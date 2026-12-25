@@ -314,5 +314,9 @@
   {
     "date": "2026-12-24",
     "seed_mapping": "Translated the S&P 500 close of 7428.71 into an escalating market valuation index broadcast by the town's radios, and the 5.3 earthquake near Pondaguitan into a sudden, deep tectonic shudder beneath the bay's floor."
+  },
+  {
+    "date": "2026-12-25",
+    "seed_mapping": "Translated the S&P 500 closing index of 7,430.93 into the town's municipal valuation index, and the 4.9 earthquake in Mexico into a subterranean seismic jolt beneath the bay."
   }
 ]
